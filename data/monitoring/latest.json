@@ -1,20 +1,7 @@
 {
-  "generatedAt": "2026-12-01T14:29:07.242Z",
+  "generatedAt": "2026-12-02T20:16:40.898Z",
   "watchlistCount": 22,
-  "count": 1,
+  "count": 0,
   "failures": [],
-  "items": [
-    {
-      "id": "진천명품 휴미락캠핑장|Google 뉴스|https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SVpOZVVyOU9HYmVUc2w4TXQ2NUR0NlRpeDk3bVRPUkxSeVhsYldvRTRVZmdlUmZlQks4VEFacHBPbzF3WEF5cG9vTFNyVnJMRS1MYXdrYk1ZSk9GSjRV?oc=5",
-      "client": "진천명품 휴미락캠핑장",
-      "source": "Google 뉴스",
-      "title": "진천명품휴미락캠핑장 - 고향사랑기부제 위기브",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SVpOZVVyOU9HYmVUc2w4TXQ2NUR0NlRpeDk3bVRPUkxSeVhsYldvRTRVZmdlUmZlQks4VEFacHBPbzF3WEF5cG9vTFNyVnJMRS1MYXdrYk1ZSk9GSjRV?oc=5",
-      "summary": "진천명품휴미락캠핑장 &nbsp;&nbsp; 고향사랑기부제 위기브",
-      "publishedAt": "Mon, 23 Nov 2026 15:00:00 GMT",
-      "date": "2026-12-01",
-      "sentiment": "중립",
-      "status": "pending"
-    }
-  ]
+  "items": []
 }
